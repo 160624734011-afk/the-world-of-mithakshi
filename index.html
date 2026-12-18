@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The World of Mithakshi ♡</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3eee5;color:#725e4b;font-family:Georgia,serif}
+.cover{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:25px;background:linear-gradient(135deg,#f8f3e9,#eae0d2)}
+.cover-card{background:#fffdf8;border:1px solid #e6d9c9;padding:65px 25px;text-align:center;width:100%;max-width:650px;box-shadow:0 15px 45px #8c796022}
+.small{font-size:11px;letter-spacing:3px;color:#a38d75}
+h1{font-size:clamp(38px,9vw,65px);font-weight:normal;line-height:1.2;margin:25px 0}
+.subtitle{font-style:italic;color:#a18b76}
+.teddy{font-size:55px;margin:25px}
+button{background:#b49c82;color:white;border:0;padding:14px 28px;margin-top:20px;cursor:pointer;font-family:Georgia,serif;font-size:15px}
+button:hover{background:#947b63}
+#album{display:none}
+header{text-align:center;padding:45px 15px;background:#fbf7ef;border-bottom:1px solid #e6d9c9}
+header h2{font-size:clamp(32px,7vw,48px);font-weight:normal;margin:15px 0}
+nav{position:sticky;top:0;background:#fbf7ef;display:flex;overflow-x:auto;justify-content:flex-start;gap:15px;padding:15px;z-index:5}
+nav a{color:#806c57;text-decoration:none;white-space:nowrap;font-size:12px}
+.intro{text-align:center;font-style:italic;color:#a18b76;padding:25px 15px}
+.chapter{max-width:950px;margin:45px auto;padding:15px}
+.chapter-title{text-align:center;margin-bottom:25px}
+.chapter-title h3{font-size:30px;font-weight:normal;margin:10px}
+.chapter-title p{font-style:italic;color:#a18b76}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.photo{background:#fffdf9;padding:9px 9px 16px;box-shadow:0 5px 18px #806c571c;transform:rotate(var(--tilt));}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#eee6db;display:block}
+.photo p{text-align:center;font-style:italic;font-size:13px;margin:13px 2px 0}
+.note{text-align:center;padding:35px 20px;font-style:italic;color:#a18b76;line-height:1.8}
+footer{text-align:center;background:#eae0d2;padding:30px;font-style:italic}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:13px}.photo{padding:7px 7px 13px}.photo p{font-size:11px}.chapter{padding:10px}}
+</style>
+</head>
+<body>
+
+<section class="cover" id="cover">
+<div class="cover-card">
+<div class="small">A LITTLE COLLECTION OF MEMORIES</div>
+<div class="teddy">🧸 ♡ ✿</div>
+<h1>The World of<br>Mithakshi ♡</h1>
+<p class="subtitle">A little book of precious memories</p>
+<div class="teddy">🌷</div>
+<button onclick="openAlbum()">Enter our little world ♡</button>
+</div>
+</section>
+
+<main id="album">
+<header>
+<div class="small">A LITTLE COLLECTION OF MEMORIES</div>
+<h2>The World of Mithakshi ♡</h2>
+<p class="subtitle">Little moments, forever cherished.</p>
+</header>
+
+<nav>
+<a href="#begin">Little Beginnings</a>
+<a href="#moments">Tiny Moments</a>
+<a href="#firsts">Firsts</a>
+<a href="#growing">Growing Up</a>
+<a href="#favourites">Favourite Memories</a>
+</nav>
+
+<p class="intro">A tiny scrapbook filled with the biggest love. Every picture tells a story. ♡</p>
+
+<section class="chapter" id="begin">
+<div class="chapter-title">
+<div class="small">CHAPTER 01</div>
+<h3>Little Beginnings</h3>
+<p>Where our sweetest story began.</p>
+</div>
+<div class="grid">
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo1.jpg" alt="Baby photo 1"><p>Our little beginning ♡</p></div>
+<div class="photo" style="--tilt:2deg"><img src="photos/photo2.jpg" alt="Baby photo 2"><p>So tiny, so loved</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo3.jpg" alt="Baby photo 3"><p>A precious moment</p></div>
+<div class="photo" style="--tilt:2deg"><img src="photos/photo4.jpg" alt="Baby photo 4"><p>Our sunshine</p></div>
+</div>
+</section>
+
+<section class="chapter" id="moments">
+<div class="chapter-title">
+<div class="small">CHAPTER 02</div>
+<h3>Tiny Moments</h3>
+<p>Everyday memories we treasure.</p>
+</div>
+<div class="grid">
+<div class="photo" style="--tilt:2deg"><img src="photos/photo5.jpg" alt="Baby photo 5"><p>Little things, big love</p></div>
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo6.jpg" alt="Baby photo 6"><p>That lovely smile</p></div>
+<div class="photo" style="--tilt:1deg"><img src="photos/photo7.jpg" alt="Baby photo 7"><p>Just being you</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo8.jpg" alt="Baby photo 8"><p>Sweet little days</p></div>
+</div>
+</section>
+
+<section class="chapter" id="firsts">
+<div class="chapter-title">
+<div class="small">CHAPTER 03</div>
+<h3>Firsts</h3>
+<p>Little milestones, endless happiness.</p>
+</div>
+<div class="grid">
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo9.jpg" alt="Baby photo 9"><p>First precious memory</p></div>
+<div class="photo" style="--tilt:2deg"><img src="photos/photo10.jpg" alt="Baby photo 10"><p>A moment to remember</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo11.jpg" alt="Baby photo 11"><p>Look how far you've come</p></div>
+<div class="photo" style="--tilt:1deg"><img src="photos/photo12.jpg" alt="Baby photo 12"><p>One for the memory book</p></div>
+</div>
+</section>
+
+<section class="chapter" id="growing">
+<div class="chapter-title">
+<div class="small">CHAPTER 04</div>
+<h3>Growing Up</h3>
+<p>Every day, a little more wonderful.</p>
+</div>
+<div class="grid">
+<div class="photo" style="--tilt:2deg"><img src="photos/photo13.jpg" alt="Baby photo 13"><p>Growing with love</p></div>
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo14.jpg" alt="Baby photo 14"><p>Beautiful little you</p></div>
+<div class="photo" style="--tilt:1deg"><img src="photos/photo15.jpg" alt="Baby photo 15"><p>Another page of joy</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo16.jpg" alt="Baby photo 16"><p>Our favourite view</p></div>
+</div>
+</section>
+
+<section class="chapter" id="favourites">
+<div class="chapter-title">
+<div class="small">CHAPTER 05</div>
+<h3>Favourite Memories</h3>
+<p>Moments to keep forever.</p>
+</div>
+<div class="grid">
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo17.jpg" alt="Baby photo 17"><p>A memory to treasure</p></div>
+<div class="photo" style="--tilt:2deg"><img src="photos/photo18.jpg" alt="Baby photo 18"><p>Forever our favourite</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo19.jpg" alt="Baby photo 19"><p>So much love</p></div>
+<div class="photo" style="--tilt:1deg"><img src="photos/photo20.jpg" alt="Baby photo 20"><p>To many more memories ♡</p></div>
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo21.jpg" alt="Baby photo 21"><p>Little treasure</p></div>
+<div class="photo" style="--tilt:2deg"><img src="photos/photo22.jpg" alt="Baby photo 22"><p>Our sweetest days</p></div>
+<div class="photo" style="--tilt:-1deg"><img src="photos/photo23.jpg" alt="Baby photo 23"><p>Lovely moments</p></div>
+<div class="photo" style="--tilt:1deg"><img src="photos/photo24.jpg" alt="Baby photo 24"><p>Always and forever</p></div>
+<div class="photo" style="--tilt:-2deg"><img src="photos/photo25.jpg" alt="Baby photo 25"><p>With all our love ♡</p></div>
+</div>
+</section>
+
+<div class="note">“You are made of tiny moments, endless wonder, and a love bigger than words.”<br>♡</div>
+<footer>Made with love for Mithakshi ♡</footer>
+</main>
+
+<script>
+function openAlbum(){
+document.getElementById("cover").style.display="none";
+document.getElementById("album").style.display="block";
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
